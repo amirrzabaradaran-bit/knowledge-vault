@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated vault database & temp artifacts
+vault.db
+vault.db-wal
+vault.db-shm
+_temp-*/
+
+# Heavy local media & archive exports
+*.mp4
+*.mkv
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

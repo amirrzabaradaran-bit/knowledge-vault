@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <!-- ~10% transparent margin baked in; high contrast on both light and dark themes -->
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="#0F3220" stroke="#F4CE65" stroke-width="8"/>
+  <!-- Vault book/layers -->
+  <path d="M74 88C74 79.1634 81.1634 72 90 72H124C135.046 72 144 80.9543 144 92V182C139.5 177.2 132.8 174 125 174H86C79.3726 174 74 168.627 74 162V88Z" fill="#FAF6EE" fill-opacity="0.95"/>
+  <path d="M182 88C182 79.1634 174.837 72 166 72H150V174H170C176.627 174 182 168.627 182 162V88Z" fill="#F4CE65"/>
+  <!-- Search/index lens -->
+  <circle cx="152" cy="146" r="24" fill="#0F3220" stroke="#F4CE65" stroke-width="7"/>
+  <path d="M169.5 163.5L188 182" stroke="#F4CE65" stroke-width="9" stroke-linecap="round"/>
+  <!-- Page lines -->
+  <path d="M90 100H126" stroke="#0F3220" stroke-width="6" stroke-linecap="round"/>
+  <path d="M90 122H122" stroke="#0F3220" stroke-width="6" stroke-linecap="round"/>
+  <path d="M90 144H112" stroke="#0F3220" stroke-width="6" stroke-linecap="round"/>
+</svg>

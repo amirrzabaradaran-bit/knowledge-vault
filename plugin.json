@@ -1,0 +1,17 @@
+{
+  "name": "knowledge-vault",
+  "displayName": "Knowledge Vault",
+  "version": "1.0.0",
+  "description": "Workspace-level knowledge vault plugin: interactive setup wizard, cross-platform Python SQLite FTS5 search with Persian/English normalization, parallel ffmpeg + Flash audio/video transcription, slide PDF inspection, and structured note curation.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Amirreza Baradaran",
+    "url": "https://github.com/amirrzabaradaran-bit"
+  },
+  "repository": "https://github.com/amirrzabaradaran-bit/knowledge-vault",
+  "suggestedPrompts": [
+    "بانک دیتای یادگیری من رو راه‌اندازی کن (مصاحبه و ساخت ساختار)",
+    "فایل‌های جدید رو توی inbox گذاشتم؛ بررسی و پیاده‌سازی کن",
+    "توی بانک دیتام درباره یک موضوع جست‌وجو کن"
+  ]
+}
